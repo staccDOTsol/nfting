@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # Bubblegum Rarity Filtering System
 
 A Solana program that filters NFT mints from Bubblegum (Metaplex Compressed NFTs) based on rarity score thresholds. This system allows creators to ensure only NFTs above certain rarity thresholds can be minted.
